@@ -2,7 +2,7 @@ This gradle plugin will support the following features
 
 Build
 ------
-1. Compile solidity contract source. Using solc on Ubuntu if available, otherwise through docker container.
+1. Compile solidity contract source. Using solc on supported Ubuntu, otherwise through docker container.
 2. If the project structure follows the supported convention, developer doesn't need to  configure the source or output folder in the gradle build file.
 The default convention is similar to maven / gradle based java project with the following folder structure for solidity projects.
     ```
